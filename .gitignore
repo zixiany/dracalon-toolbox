@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+out/
+state/
+.qidian-profile/
+dracalon_config.json
+dist/
+build/
+.venv/
+work/
+# 第三方页面 / 站点文档，不随公开仓库分发
+docs/*.html
+docs/*.mhtml
+docs/*_files/
+素材-该文件夹不打包/
+Update.txt
+注意.txt

@@ -1,0 +1,7 @@
+playwright>=1.40
+beautifulsoup4>=4.12
+lxml>=4.9
+requests>=2.31
+
+# 可选：界面里显示封面/截图缩略图
+# pillow>=10
